@@ -31,6 +31,8 @@ COPY     test/tryppt.cjs
 COPY     文档转AI文本.html
 OVERLAY  LICENSE（docs-src 提供）
 OVERLAY  README.md（docs-src 提供）
+OVERLAY  samples/sample-business-review.pptx（docs-src 提供）
+OVERLAY  samples/sample-weekly-brief.pdf（docs-src 提供）
 RENAMED  README.md -> README.zh.md（中文版保留，英文主README来自docs-src）
 RENAMED  build_exe.py
 RENAMED  launcher.py

@@ -23,3 +23,14 @@ python test/make-mht.py      # regenerate the synthetic Outlook .mht fixture
 ```
 
 Drag a `.pdf`, `.pptx` or `.mht` onto the page; copy the structured text out.
+
+### Try it in 10 seconds
+
+Two synthetic files ship in `samples/` so you can see the output without hunting for a document (all figures fictional):
+
+| File | What it exercises |
+|---|---|
+| `samples/sample-weekly-brief.pdf` | Headings, running text, a five-column table, a bullet list — the PDF path (layout reconstruction from glyph positions) |
+| `samples/sample-business-review.pptx` | Free-positioned KPI boxes, a table, a native chart, two-column bullets — the PPTX path (position-aware text) |
+
+Open the HTML, drop either file in, and read the structured text on the right.
